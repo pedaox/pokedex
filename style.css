@@ -1,0 +1,83 @@
+/*Fundo geral*/
+body{
+    font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 42px;
+  font-style: normal;
+  background: linear-gradient(90deg, #44aeef 5%, #bb2222 95%);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+/* Caixa principal*/
+.container{
+    background: aliceblue;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0, 0.2);
+    padding: 20px 30px;
+    width: 350px;
+    text-align: center;
+}
+/* Título */
+.container h1{
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: rgb(94, 137, 84);
+    letter-spacing: 1px;
+}
+/* Input */
+input[type="text"]{
+    width: 80%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    transform: 0.3s;
+}
+input[type="text"]{
+    border-color: #80b47d;
+}
+/* butaio */
+button{
+    margin-left: 5px;
+    padding: 10px 5px;
+    background: #afdfe9;
+    font-size: 16px;
+    color: #892e2e;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 13px;
+}
+button:hover{
+    background: #9cd5f8;
+}
+/* resultado*/
+#resultado{
+    margin-top: 20px;
+}
+#resultado h2{
+    font-size: 22px;
+    color: #330f81;
+    margin-bottom: 10px;
+}
+#resultado img{
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    transition: transform 0.3s;
+}
+#resultado img:hover{
+    transform: scale(1.1);
+}
+#resultado p{
+    font-size: 16px;
+    margin: 5px 0;
+    color: #4b2f65
+}
